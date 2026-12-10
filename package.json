@@ -1,0 +1,21 @@
+{
+  "name": "awe_foldercolors",
+  "version": "1.0.0",
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/l10n.mjs && esbuild src/files.js --bundle --minify --format=iife --target=es2022 --legal-comments=linked --sourcemap --define:process.env.NODE_ENV='\"production\"' --define:appName='\"awe_foldercolors\"' --define:appVersion='\"1.0.0\"' --outfile=js/awe_foldercolors-files.js",
+    "package": "npm run build && bash scripts/package.sh"
+  },
+  "dependencies": {
+    "@nextcloud/axios": "2.6.0",
+    "@nextcloud/event-bus": "3.3.3",
+    "@nextcloud/files": "4.1.1",
+    "@nextcloud/l10n": "3.4.1",
+    "@nextcloud/router": "3.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

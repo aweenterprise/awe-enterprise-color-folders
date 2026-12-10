@@ -1,0 +1,8 @@
+# Changelog
+
+## 1.0.0
+
+* Set and remove folder colors from the Files app (red, orange, yellow, green, blue, purple, gray)
+* Colors are shared by everyone who can see the folder; changing them needs edit permission
+* Colors are removed when a folder is deleted permanently
+* English and German

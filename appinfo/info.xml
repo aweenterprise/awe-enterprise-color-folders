@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+	<id>awe_foldercolors</id>
+	<name>Folder Colors by Awe-Enterprise.de</name>
+	<name lang="de">Farb-Ordner von Awe-Enterprise.de</name>
+	<summary>Give folders a color, visible to everyone who can see them</summary>
+	<summary lang="de">Ordnern eine Farbe geben, sichtbar für alle mit Zugriff</summary>
+	<description><![CDATA[Pick a color for any folder in the Files app and the folder icon is shown in that color, in list and grid view.
+
+* Seven colors: red, orange, yellow, green, blue, purple and gray
+* The color belongs to the folder, so everyone who can see it sees the same color, including shared folders and Team folders
+* Only people who may edit a folder can change its color
+* English and German]]></description>
+	<description lang="de"><![CDATA[Wähle in der Dateien-App eine Farbe für einen Ordner. Das Ordnersymbol wird in dieser Farbe angezeigt, in der Listen- und in der Kachelansicht.
+
+* Sieben Farben: Rot, Orange, Gelb, Grün, Blau, Lila und Grau
+* Die Farbe gehört zum Ordner, alle mit Zugriff sehen dieselbe Farbe, auch in geteilten Ordnern und Teamordnern
+* Nur wer einen Ordner bearbeiten darf, kann seine Farbe ändern
+* Deutsch und Englisch]]></description>
+	<version>1.0.0</version>
+	<licence>AGPL-3.0-or-later</licence>
+	<author>Awe Enterprise</author>
+	<namespace>AweFolderColors</namespace>
+	<category>files</category>
+	<category>customization</category>
+	<website>https://awe-enterprise.de</website>
+	<bugs>https://github.com/aweenterprise/awe-folder-colors/issues</bugs>
+	<repository type="git">https://github.com/aweenterprise/awe-folder-colors.git</repository>
+	<screenshot>https://raw.githubusercontent.com/aweenterprise/awe-folder-colors/main/screenshots/grid-view.jpg</screenshot>
+	<screenshot>https://raw.githubusercontent.com/aweenterprise/awe-folder-colors/main/screenshots/list-view.jpg</screenshot>
+	<screenshot>https://raw.githubusercontent.com/aweenterprise/awe-folder-colors/main/screenshots/color-menu.jpg</screenshot>
+	<dependencies>
+		<nextcloud min-version="35" max-version="35"/>
+	</dependencies>
+	<background-jobs>
+		<job>OCA\AweFolderColors\BackgroundJob\PruneColors</job>
+	</background-jobs>
+</info>
