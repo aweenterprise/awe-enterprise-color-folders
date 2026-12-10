@@ -1,6 +1,8 @@
 # Folder Colors by Awe-Enterprise.de
 
-Give folders a color in the Files app. The folder icon is shown in that color, in list and grid view.
+Give your folders a color, so you and your team find the right one at a glance. Right-click a folder in Files, pick a color, done.
+
+Made by [Awe-Enterprise.de](https://awe-enterprise.de) in Düsseldorf. We automate everyday processes for small and medium-sized businesses and run them on our own servers in Germany.
 
 * Right-click a folder (or open its "..." menu), choose **Folder color**, pick red, orange, yellow, green, blue, purple or gray. **Remove color** restores the default.
 * The color belongs to the folder: everyone who can see it sees the same color, including shared folders and Team folders.
