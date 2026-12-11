@@ -29,11 +29,11 @@ Entwickelt von Awe-Enterprise.de aus Düsseldorf. Wir automatisieren wiederkehre
 	<category>files</category>
 	<category>customization</category>
 	<website>https://awe-enterprise.de</website>
-	<bugs>https://github.com/aweenterprise/awe-folder-colors/issues</bugs>
-	<repository type="git">https://github.com/aweenterprise/awe-folder-colors.git</repository>
-	<screenshot>https://raw.githubusercontent.com/aweenterprise/awe-folder-colors/main/screenshots/grid-view.jpg</screenshot>
-	<screenshot>https://raw.githubusercontent.com/aweenterprise/awe-folder-colors/main/screenshots/list-view.jpg</screenshot>
-	<screenshot>https://raw.githubusercontent.com/aweenterprise/awe-folder-colors/main/screenshots/color-menu.jpg</screenshot>
+	<bugs>https://github.com/aweenterprise/awe-enterprise-color-folders/issues</bugs>
+	<repository type="git">https://github.com/aweenterprise/awe-enterprise-color-folders.git</repository>
+	<screenshot>https://raw.githubusercontent.com/aweenterprise/awe-enterprise-color-folders/main/screenshots/grid-view.jpg</screenshot>
+	<screenshot>https://raw.githubusercontent.com/aweenterprise/awe-enterprise-color-folders/main/screenshots/list-view.jpg</screenshot>
+	<screenshot>https://raw.githubusercontent.com/aweenterprise/awe-enterprise-color-folders/main/screenshots/color-menu.jpg</screenshot>
 	<dependencies>
 		<nextcloud min-version="35" max-version="35"/>
 	</dependencies>
