@@ -2,6 +2,12 @@
 
 Give your folders a color, so you and your team find the right one at a glance. Right-click a folder in Files, pick a color, done.
 
+![Folders in different colors in grid view](screenshots/grid-view.jpg)
+
+![Menu for choosing a folder color](screenshots/color-menu.jpg)
+
+![Colored folders in list view](screenshots/list-view.jpg)
+
 Made by [Awe-Enterprise.de](https://awe-enterprise.de) in Düsseldorf. We automate everyday processes for small and medium-sized businesses and run them on our own servers in Germany.
 
 * Right-click a folder (or open its "..." menu), choose **Folder color**, pick red, orange, yellow, green, blue, purple or gray. **Remove color** restores the default.
@@ -13,7 +19,9 @@ Requires Nextcloud 35.
 
 ## Install
 
-Copy the folder `awe_foldercolors` (from `build/awe_foldercolors.tar.gz`) into `custom_apps/`, then:
+In Nextcloud, open **Apps** and search for "Folder Colors", or get it from the [Nextcloud App Store](https://apps.nextcloud.com/apps/awe_foldercolors).
+
+Manual install: copy the folder `awe_foldercolors` (from `build/awe_foldercolors.tar.gz`) into `custom_apps/`, then:
 
 ```bash
 occ app:enable awe_foldercolors
@@ -45,7 +53,7 @@ Colors are read through WebDAV with the properties `nc:awe-foldercolors-color` a
 
 ## Limits
 
-* Colors show in the Files app, not in the file picker, on public share pages or in the desktop and mobile clients.
+* Colors show in the Files app and in the "move or copy" dialog, not on public share pages or in the desktop and mobile clients.
 * The icons are matched through attributes of the Files app's list. A future major version of the server may need an update of this app.
 
 ## Deutsch
