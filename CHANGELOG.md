@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+* Website and contact details in the app description
+
 ## 1.0.1
 
 * Folder colors are now also shown in the "move or copy" dialog

@@ -62,6 +62,10 @@ Ordnern in der Dateien-App eine Farbe geben: Rechtsklick auf einen Ordner (oder 
 
 Alle mit Zugriff auf den Ordner sehen dieselbe Farbe, auch in Teamordnern. Ändern kann sie nur, wer den Ordner bearbeiten darf.
 
+## Contact
+
+[awe-enterprise.de](https://awe-enterprise.de) · [info@aweenterprise.de](mailto:info@aweenterprise.de) · [Book a free intro call](https://workspace.aweenterprise.de/apps/calendar/appointment/z8MSJMwWDtkR)
+
 ## License
 
 AGPL-3.0-or-later

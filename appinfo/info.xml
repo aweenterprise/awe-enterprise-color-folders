@@ -13,7 +13,13 @@
 * Only people who may edit a folder can change its color
 * Colors stay on your own server
 
-Made by Awe-Enterprise.de in Düsseldorf. We automate everyday processes for small and medium-sized businesses and run them on our own servers in Germany.]]></description>
+Made by Awe-Enterprise.de in Düsseldorf. We automate everyday processes for small and medium-sized businesses and run them on our own servers in Germany.
+
+**Need help with Nextcloud or automation?**
+
+* Website: [awe-enterprise.de](https://awe-enterprise.de)
+* Email: [info@aweenterprise.de](mailto:info@aweenterprise.de)
+* [Book a free intro call](https://workspace.aweenterprise.de/apps/calendar/appointment/z8MSJMwWDtkR)]]></description>
 	<description lang="de"><![CDATA[Geben Sie Ihren Ordnern eine Farbe, damit Sie und Ihr Team den richtigen sofort finden. Rechtsklick auf den Ordner, Farbe wählen, fertig.
 
 * Rot, Orange, Gelb, Grün, Blau, Lila und Grau
@@ -21,14 +27,24 @@ Made by Awe-Enterprise.de in Düsseldorf. We automate everyday processes for sma
 * Nur wer einen Ordner bearbeiten darf, kann seine Farbe ändern
 * Die Farben bleiben auf Ihrem eigenen Server
 
-Entwickelt von Awe-Enterprise.de aus Düsseldorf. Wir automatisieren wiederkehrende Abläufe für kleine und mittlere Unternehmen und betreiben sie auf eigenen Servern in Deutschland.]]></description>
-	<version>1.0.1</version>
+Entwickelt von Awe-Enterprise.de aus Düsseldorf. Wir automatisieren wiederkehrende Abläufe für kleine und mittlere Unternehmen und betreiben sie auf eigenen Servern in Deutschland.
+
+**Hilfe bei Nextcloud oder Automatisierung gesucht?**
+
+* Website: [awe-enterprise.de](https://awe-enterprise.de)
+* E-Mail: [info@aweenterprise.de](mailto:info@aweenterprise.de)
+* [Kostenloses Erstgespräch buchen](https://workspace.aweenterprise.de/apps/calendar/appointment/z8MSJMwWDtkR)]]></description>
+	<version>1.0.2</version>
 	<licence>AGPL-3.0-or-later</licence>
-	<author>Awe Enterprise</author>
+	<author mail="info@aweenterprise.de" homepage="https://awe-enterprise.de">Awe Enterprise</author>
 	<namespace>AweFolderColors</namespace>
+	<documentation>
+		<user>https://github.com/aweenterprise/awe-enterprise-color-folders#readme</user>
+	</documentation>
 	<category>files</category>
 	<category>customization</category>
 	<website>https://awe-enterprise.de</website>
+	<discussion>https://github.com/aweenterprise/awe-enterprise-color-folders/issues</discussion>
 	<bugs>https://github.com/aweenterprise/awe-enterprise-color-folders/issues</bugs>
 	<repository type="git">https://github.com/aweenterprise/awe-enterprise-color-folders.git</repository>
 	<screenshot>https://raw.githubusercontent.com/aweenterprise/awe-enterprise-color-folders/main/screenshots/grid-view.jpg</screenshot>
