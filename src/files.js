@@ -6,7 +6,7 @@ import { registerDavProperty } from '@nextcloud/files/dav'
 import { translate as t } from '@nextcloud/l10n'
 import { generateOcsUrl } from '@nextcloud/router'
 import { COLORS } from './colors.js'
-import { COLOR_ATTRIBUTE, remember } from './paint.js'
+import { COLOR_ATTRIBUTE, remember, watchFilePicker } from './paint.js'
 
 const EDITABLE_ATTRIBUTE = 'awe-foldercolors-editable'
 const MENU_ID = 'awe-foldercolors'
@@ -17,6 +17,12 @@ const icon = (path, hex) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
 
 registerDavProperty(`nc:${COLOR_ATTRIBUTE}`)
 registerDavProperty(`nc:${EDITABLE_ATTRIBUTE}`)
+
+if (document.body) {
+	watchFilePicker()
+} else {
+	document.addEventListener('DOMContentLoaded', watchFilePicker)
+}
 
 subscribe('files:list:updated', ({ folder, contents }) => {
 	remember(folder)

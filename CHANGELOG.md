@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+* Folder colors are now also shown in the "move or copy" dialog
+
 ## 1.0.0
 
 * Set and remove folder colors from the Files app (red, orange, yellow, green, blue, purple, gray)
